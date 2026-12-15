@@ -6,9 +6,15 @@
 
 </div>
 
-> **Open to work** · **Roles:** AI Engineer / Backend Engineer / LLM Infrastructure Engineer · **Location:** Germany (remote considered, relocating from Tehran, GMT+3:30) · **Research:** summer 2027 internships · **Contact:** [Portfolio](https://hoosseinrahimi.github.io/) · [LinkedIn](https://www.linkedin.com/in/hossein-rahimi-cs/)
+> **Open to work** · **Roles:** AI Engineer / Backend Engineer / LLM Infrastructure Engineer · **Based in Tehran, preparing a move to Germany** · **Open to:** AI/Backend roles in Germany and research internships (summer 2027) · **Contact:** [Portfolio](https://hoosseinrahimi.github.io/) · [LinkedIn](https://www.linkedin.com/in/hossein-rahimi-cs/)
 
 I build **reliable AI systems and developer tools** — clear API boundaries, security controls, and production-minded operations. My work spans governed agent workflows, LLM gateways, distributed extraction, and the backends and dashboards that keep them observable.
+
+## Now
+
+- **Technical writer / course reviewer at Finca** — reviewing AI/ML course lessons chapter by chapter (text, code, exercises, and images) for technical accuracy and clear Persian localization.
+- **German B2 path** — studying toward a Goethe/ÖSD B2 certificate as part of preparing to live and work in Germany.
+- **Building an OpenBot agent team** — a small multi-agent setup for research, coding, and content workflows, with human approval gates on anything that leaves the machine.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -82,6 +88,13 @@ I build **reliable AI systems and developer tools** — clear API boundaries, se
 </td>
 </tr>
 </table>
+
+## Research
+
+Both papers are **accepted** (2026):
+
+- **Training-Free Photometric Test-Time Fusion for Traffic-Sign Detection** — accepted at **MVIP 2026**. Reproducible full-fold experiments: [eamf-itsd-mvip2026](https://github.com/HoosseinRahimi/eamf-itsd-mvip2026).
+- **معماری مرجع دانشگاه عامل‌محور برای خدمات دانشجویی ایران** (A reference architecture for an agent-based university for Iranian student services) — accepted at **CFU 2026** (poster).
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -166,9 +179,20 @@ I build **reliable AI systems and developer tools** — clear API boundaries, se
 </tr>
 </table>
 
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HoosseinRahimi/HoosseinRahimi/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HoosseinRahimi/HoosseinRahimi/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/HoosseinRahimi/HoosseinRahimi/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
 <div align="center">
 <br>
 <sub><b>Build → test → harden → observe → improve → repeat.</b></sub>
 <br>
-<sub>© 2026 Hossein Rahimi</sub>
+<sub>© 2026 Hossein Rahimi · This profile is updated monthly — last update: December 2026.</sub>
 </div>
+
