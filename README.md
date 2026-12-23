@@ -13,7 +13,7 @@ I build **reliable AI systems and developer tools** — clear API boundaries, se
 ## Now
 
 - **Technical writer / course reviewer at Finca** — reviewing AI/ML course lessons chapter by chapter (text, code, exercises, and images) for technical accuracy and clear Persian localization.
-- **German B2 path** — studying toward a Goethe/ÖSD B2 certificate as part of preparing to live and work in Germany.
+- **German B2 path** — studying toward a Goethe/ÖSD c1 certificate as part of preparing to live and work in Germany.
 - **Building an OpenBot agent team** — a small multi-agent setup for research, coding, and content workflows, with human approval gates on anything that leaves the machine.
 
 <img src="assets/divider.svg" alt="" width="100%">
