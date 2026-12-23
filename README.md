@@ -77,7 +77,7 @@ I build **reliable AI systems and developer tools** — clear API boundaries, se
 <br><br>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/HoosseinRahimi/eamf-itsd-mvip2026"><img src="assets/showcase/eamf-itsd.png" alt="EAMF-ITSD — MVIP 2026 photometric test-time fusion study" width="100%"></a>
+<a href="https://github.com/HoosseinRahimi/eamf-itsd-mvip2026"><img src="assets/showcase/eamf-itsd.jpg" alt="EAMF-ITSD — MVIP 2026 photometric test-time fusion study" width="100%"></a>
 <br><br>
 <a href="https://github.com/HoosseinRahimi/eamf-itsd-mvip2026"><b>EAMF-ITSD (MVIP 2026)</b></a> <a href="https://github.com/HoosseinRahimi/eamf-itsd-mvip2026/releases/tag/paper80-camera-ready-20261028"><code>camera-ready</code></a>
 <br>
