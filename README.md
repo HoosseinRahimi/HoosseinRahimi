@@ -13,7 +13,7 @@ I build **reliable AI systems and developer tools** — clear API boundaries, se
 ## Now
 
 - **Technical writer / course reviewer at Finca** — reviewing AI/ML course lessons chapter by chapter (text, code, exercises, and images) for technical accuracy and clear Persian localization.
-- **German B2 path** — studying toward a Goethe/ÖSD c1 certificate as part of preparing to live and work in Germany.
+- **German** — working toward B2, with a Goethe or ÖSD C1 certificate as my longer-term goal.
 - **Building an OpenBot agent team** — a small multi-agent setup for research, coding, and content workflows, with human approval gates on anything that leaves the machine.
 
 <img src="assets/divider.svg" alt="" width="100%">
@@ -100,8 +100,18 @@ Both papers are **accepted** (2026):
 
 ## Open source
 
+### Merged contributions
+
+- **[Transloco](https://github.com/jsverse/transloco)** — [detect unbalanced braces in translations](https://github.com/jsverse/transloco/pull/1074) and [let the host finish cleanup on exit](https://github.com/jsverse/transloco/pull/1073).
+- **[Open Notebook](https://github.com/lfnovo/open-notebook)** — [give the chat model the current date](https://github.com/lfnovo/open-notebook/pull/1716).
+- **[Backlot](https://github.com/brekkylab/backlot)** — [validate Google Drive corpus parameters](https://github.com/brekkylab/backlot/pull/1903).
+- **[Antwork](https://github.com/polynode-co/antwork)** — [show tool arguments in CLI help](https://github.com/polynode-co/antwork/pull/293).
+- **[H3](https://github.com/h3js/h3)** — [correct routing and lazy handler examples in the v2 migration guide](https://github.com/h3js/h3/pull/1729).
 - **[book-to-skill](https://github.com/virgiliojr94/book-to-skill)** — merged [project-local skill paths (#210)](https://github.com/virgiliojr94/book-to-skill/pull/210) and [OpenClaw skill discovery & validation (#209)](https://github.com/virgiliojr94/book-to-skill/pull/209).
-- **[BerriAI/litellm](https://github.com/BerriAI/litellm)** — open PRs: [OTel session header propagation (#51015)](https://github.com/BerriAI/litellm/pull/51015), [proxy admin UI link fix (#50907)](https://github.com/BerriAI/litellm/pull/50907), and [MCP explicit HTTP SSL fix (#50844)](https://github.com/BerriAI/litellm/pull/50844).
+
+### Open pull requests
+
+- **[BerriAI/litellm](https://github.com/BerriAI/litellm)** — open PRs: [OTel session header propagation (#51015)](https://github.com/BerriAI/litellm/pull/51015) and [proxy admin UI link fix (#50907)](https://github.com/BerriAI/litellm/pull/50907).
 - **[litestar-org/litestar](https://github.com/litestar-org/litestar)** — open PR: [OpenAPI HTTP status phrases (#5075)](https://github.com/litestar-org/litestar/pull/5075).
 
 <img src="assets/divider.svg" alt="" width="100%">
@@ -115,6 +125,9 @@ Both papers are **accepted** (2026):
 <img src="assets/divider.svg" alt="" width="100%">
 
 ## More work
+
+- **[LocalDock](https://github.com/HoosseinRahimi/localdock)** — Discover local services, check their health and manage processes from a Windows desktop app built with Rust, Tauri and React.
+- **[MCP Pulse](https://github.com/HoosseinRahimi/mcp-pulse)** — Rank MCP servers by usage and resource cost, start them on demand and put idle servers to sleep.
 
 - **[Deutsch Rah](https://github.com/HoosseinRahimi/deutsch-rah-showcase)** ([Live ↗](https://deutsch-rah.vercel.app/)) — Persian-first German learning platform with adaptive practice and an AI coach.
 - **[Wortgut](https://github.com/HoosseinRahimi/wortgut-showcase)** ([Live ↗](https://hoosseinrahimi.github.io/wortgut-showcase/)) — German dictionary and learning app (web/PWA & Android).
